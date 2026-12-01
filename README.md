@@ -1,5 +1,13 @@
 # Geist TOTEM ZMK Module
 
+Fork of [victorlucachi/zmk-keyboards-totem](https://github.com/victorlucachi/zmk-keyboards-totem).
+
+## Changes from upstream
+
+- `kscan0` is marked `wakeup-source`, so both halves wake from deep sleep on a key press (`CONFIG_ZMK_SLEEP=y`).
+
+Works with both ZMK `main` and ZMK `v0.3`.
+
 ## Setting up your TOTEM
 
 - Open the following [link](https://github.com/zmkfirmware/unified-zmk-config-template), click the green `Use this template` button in the upper right corner, and create a new repository
@@ -17,7 +25,7 @@ manifest:
     revision: main
     import: app/west.yml
   - name: zmk-keyboards-totem
-    url: https://github.com/victorlucachi/zmk-keyboards-totem
+    url: https://github.com/xkonni/zmk-keyboards-totem
     revision: main
     path: modules/zmk-keyboards-totem
   self:
